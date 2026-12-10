@@ -1,0 +1,1504 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smile Dental Thalassery | Modern Pain-Free Dental Care</title>
+    <meta name="description" content="Clean, modern, pain-free dental care in Thalassery, Kerala. Implants, invisible aligners, laser root canal, and smile design." />
+
+    <!-- Google Font: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        tealbrand: {
+                            50: '#f0fdfa',
+                            100: '#ccfbf1',
+                            500: '#14b8a6',
+                            600: '#0d9488',
+                            700: '#0f766e',
+                            900: '#134e4a',
+                            950: '#042f2e',
+                        }
+                    }
+                }
+            }
+        };
+    </script>
+
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Instant Saved / System Theme Detection -->
+    <script>
+        (function () {
+            const saved = localStorage.getItem('smiledental_clean_theme');
+            if (saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+                document.documentElement.classList.add('dark');
+            } else {
+                document.documentElement.classList.remove('dark');
+            }
+        })();
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased selection:bg-tealbrand-600 selection:text-white transition-colors duration-200">
+
+    <!-- ==================== 1. STICKY MINIMALIST HEADER ==================== -->
+    <header class="sticky top-0 z-40 bg-white/95 dark:bg-slate-950/95 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+            
+            <!-- Brand Logo -->
+            <a href="#home" id="logo-trigger" class="flex items-center gap-2.5 shrink-0 select-none">
+                <div class="w-9 h-9 rounded-xl bg-tealbrand-600 text-white flex items-center justify-center">
+                    <i data-lucide="sparkles" class="w-5 h-5"></i>
+                </div>
+                <div class="leading-tight">
+                    <span class="font-extrabold text-base sm:text-lg tracking-tight text-slate-900 dark:text-white">Smile<span class="text-tealbrand-600 dark:text-tealbrand-500">Dental</span></span>
+                    <span class="block text-[10px] font-semibold uppercase tracking-widest text-slate-500 dark:text-slate-400">Thalassery</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation Links -->
+            <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-slate-600 dark:text-slate-300">
+                <a href="#treatments" class="hover:text-tealbrand-600 dark:hover:text-tealbrand-500 transition-colors">Treatments</a>
+                <a href="#doctors" class="hover:text-tealbrand-600 dark:hover:text-tealbrand-500 transition-colors">Doctors</a>
+                <a href="#gallery" class="hover:text-tealbrand-600 dark:hover:text-tealbrand-500 transition-colors">Gallery</a>
+                <a href="#reviews" class="hover:text-tealbrand-600 dark:hover:text-tealbrand-500 transition-colors">Reviews</a>
+                <a href="#faqs" class="hover:text-tealbrand-600 dark:hover:text-tealbrand-500 transition-colors">FAQs</a>
+            </nav>
+
+            <!-- Right Actions: Theme Toggle, Admin Pill & Book Button -->
+            <div class="flex items-center gap-2 sm:gap-2.5">
+                <!-- Light / Dark Mode Toggle -->
+                <button id="theme-toggle" type="button" aria-label="Toggle Light or Dark Mode" class="w-9 h-9 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 flex items-center justify-center transition-colors">
+                    <i data-lucide="sun" class="w-4 h-4 hidden dark:block text-amber-400"></i>
+                    <i data-lucide="moon" class="w-4 h-4 block dark:hidden"></i>
+                </button>
+
+                <!-- Admin Pill & Demo Popover (Visible on Mobile & PC) -->
+                <div class="relative">
+                    <button id="admin-pill-btn" type="button" aria-expanded="false" aria-controls="admin-popover" class="h-9 px-3 sm:px-3.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-tealbrand-600 dark:hover:border-tealbrand-500 text-slate-800 dark:text-slate-100 text-xs font-bold flex items-center gap-1.5 transition-colors">
+                        <span class="w-2 h-2 rounded-full bg-tealbrand-600"></span>
+                        <i data-lucide="shield" class="w-3.5 h-3.5 text-tealbrand-600 dark:text-tealbrand-500"></i>
+                        <span>Admin</span>
+                    </button>
+
+                    <!-- Demo Credentials Popover -->
+                    <div id="admin-popover" class="hidden absolute right-0 mt-2.5 w-72 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-lg p-4 space-y-3 z-50">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-extrabold uppercase tracking-wider text-tealbrand-600 dark:text-tealbrand-500">Staff Demo Access</span>
+                            <span class="text-[10px] font-bold px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">PORTAL</span>
+                        </div>
+
+                        <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200/80 dark:border-slate-700 text-xs space-y-1">
+                            <div class="flex justify-between">
+                                <span class="text-slate-500 dark:text-slate-400">Login ID:</span>
+                                <code class="font-mono font-bold text-slate-900 dark:text-white">admin</code>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-slate-500 dark:text-slate-400">Passcode:</span>
+                                <code class="font-mono font-bold text-slate-900 dark:text-white">admin123</code>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-2">
+                            <button id="open-login-modal-btn" type="button" class="py-2.5 px-3 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 text-xs font-bold text-slate-800 dark:text-slate-100 transition-colors">
+                                Open Login Modal
+                            </button>
+                            <button id="one-click-demo-btn" type="button" class="py-2.5 px-3 rounded-xl bg-tealbrand-600 hover:bg-tealbrand-700 text-white text-xs font-bold transition-colors">
+                                1-Click Demo
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Book CTA -->
+                <a href="#book" class="h-9 px-3.5 sm:px-4 rounded-xl bg-tealbrand-600 hover:bg-tealbrand-700 text-white text-xs sm:text-sm font-bold inline-flex items-center gap-1.5 transition-colors">
+                    <i data-lucide="calendar" class="w-4 h-4"></i>
+                    <span>Book</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== 2. CLEAN SPLIT HERO SECTION ==================== -->
+    <section id="home" class="py-12 sm:py-20 bg-white dark:bg-slate-950 border-b border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                
+                <!-- Left Clinic Copy -->
+                <div class="lg:col-span-6 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-tealbrand-50 dark:bg-tealbrand-950/60 border border-tealbrand-100 dark:border-tealbrand-900 text-tealbrand-700 dark:text-tealbrand-500 text-xs font-bold">
+                        <i data-lucide="map-pin" class="w-3.5 h-3.5"></i>
+                        <span>MG Road, Near Old Bus Stand • Thalassery, Kerala</span>
+                    </div>
+
+                    <h1 class="font-extrabold text-3xl sm:text-5xl tracking-tight text-slate-900 dark:text-white leading-[1.12]">
+                        Gentle, Modern Dental Care for Every Smile in <span class="text-tealbrand-600 dark:text-tealbrand-500">Thalassery.</span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
+                        From pain-free laser root canals and invisible aligners to Swiss titanium implants, our specialists deliver calm, transparent dental treatments for your whole family.
+                    </p>
+
+                    <!-- Primary Action Buttons -->
+                    <div class="flex flex-col sm:flex-row flex-wrap gap-3 pt-1">
+                        <a href="#book" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-tealbrand-600 hover:bg-tealbrand-700 text-white font-bold text-sm transition-colors">
+                            <i data-lucide="calendar-check" class="w-4 h-4"></i>
+                            <span>Book Appointment</span>
+                        </a>
+                        <a href="https://wa.me/919747415000?text=Hello%20Smile%20Dental%20Thalassery%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm transition-colors">
+                            <i data-lucide="message-circle" class="w-4 h-4"></i>
+                            <span>WhatsApp Us (+91 97474 15000)</span>
+                        </a>
+                        <a href="https://www.google.com/maps/dir/?api=1&destination=Thalassery,Kerala,India" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 hover:bg-slate-100 dark:bg-slate-900 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-100 font-bold text-sm transition-colors">
+                            <i data-lucide="navigation" class="w-4 h-4 text-tealbrand-600 dark:text-tealbrand-500"></i>
+                            <span>Get Directions (Thalassery)</span>
+                        </a>
+                    </div>
+
+                    <!-- Clean Trust Stats -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-200 dark:border-slate-800">
+                        <div>
+                            <p class="font-extrabold text-xl sm:text-2xl text-slate-900 dark:text-white">4.9 ★</p>
+                            <p class="text-xs text-slate-500 dark:text-slate-400">Google Rating</p>
+                        </div>
+                        <div>
+                            <p class="font-extrabold text-xl sm:text-2xl text-tealbrand-600 dark:text-tealbrand-500">12,000+</p>
+                            <p class="text-xs text-slate-500 dark:text-slate-400">Happy Patients</p>
+                        </div>
+                        <div>
+                            <p class="font-extrabold text-xl sm:text-2xl text-slate-900 dark:text-white">100%</p>
+                            <p class="text-xs text-slate-500 dark:text-slate-400">Class-B Sterile</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Bright Clinical Photo Card -->
+                <div class="lg:col-span-6">
+                    <div class="rounded-3xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-3">
+                        <div class="relative rounded-2xl overflow-hidden aspect-[4/3] bg-slate-100 dark:bg-slate-800">
+                            <img 
+                                src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1100&q=85" 
+                                onerror="this.onerror=null;this.src='https://placehold.co/900x680/f0fdfa/0d9488?text=Smile+Dental+Thalassery';" 
+                                alt="Bright Modern Dental Suite at Smile Dental Thalassery" 
+                                class="w-full h-full object-cover"
+                            />
+                        </div>
+                        <div class="pt-3 px-2 pb-1 flex flex-wrap items-center justify-between gap-2 text-xs">
+                            <span class="font-bold text-slate-800 dark:text-slate-200 flex items-center gap-1.5">
+                                <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                                Open Today: 9:30 AM – 8:00 PM
+                            </span>
+                            <span class="text-slate-500 dark:text-slate-400">Crystal Arcade, MG Road, Thalassery</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. CLEAN 6-CARD TREATMENTS GRID ==================== -->
+    <section id="treatments" class="py-14 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+                <div>
+                    <span class="text-xs font-extrabold uppercase tracking-widest text-tealbrand-600 dark:text-tealbrand-500">Transparent INR Pricing</span>
+                    <h2 class="font-extrabold text-2xl sm:text-4xl text-slate-900 dark:text-white mt-1">Our Dental Treatments</h2>
+                </div>
+                <p class="text-sm text-slate-600 dark:text-slate-400">Click any treatment card to pre-select it in the booking form below.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                
+                <!-- Card 1 -->
+                <button type="button" data-treatment="Dental Checkup & Digital X-Ray (₹800)" class="treatment-card text-left p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-tealbrand-600 dark:hover:border-tealbrand-500 transition-colors flex flex-col justify-between space-y-5">
+                    <div class="space-y-2.5">
+                        <div class="flex items-center justify-between">
+                            <div class="w-10 h-10 rounded-xl bg-tealbrand-50 dark:bg-tealbrand-950 text-tealbrand-600 dark:text-tealbrand-500 flex items-center justify-center">
+                                <i data-lucide="stethoscope" class="w-5 h-5"></i>
+                            </div>
+                            <span class="font-extrabold text-lg text-tealbrand-600 dark:text-tealbrand-500">₹800</span>
+                        </div>
+                        <h3 class="font-bold text-lg text-slate-900 dark:text-white">Dental Checkup & Digital X-Ray</h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Complete intraoral camera exam with low-radiation digital RVG X-ray and personalized treatment plan.</p>
+                    </div>
+                    <span class="text-xs font-bold text-tealbrand-600 dark:text-tealbrand-500 inline-flex items-center gap-1">
+                        Select Treatment <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                    </span>
+                </button>
+
+                <!-- Card 2 -->
+                <button type="button" data-treatment="Ultrasonic Scaling & Polishing (₹1,500)" class="treatment-card text-left p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-tealbrand-600 dark:hover:border-tealbrand-500 transition-colors flex flex-col justify-between space-y-5">
+                    <div class="space-y-2.5">
+                        <div class="flex items-center justify-between">
+                            <div class="w-10 h-10 rounded-xl bg-tealbrand-50 dark:bg-tealbrand-950 text-tealbrand-600 dark:text-tealbrand-500 flex items-center justify-center">
+                                <i data-lucide="sparkles" class="w-5 h-5"></i>
+                            </div>
+                            <span class="font-extrabold text-lg text-tealbrand-600 dark:text-tealbrand-500">₹1,500</span>
+                        </div>
+                        <h3 class="font-bold text-lg text-slate-900 dark:text-white">Ultrasonic Scaling & Polishing</h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Gentle ultrasonic plaque and tartar removal with stain polishing for healthy, bleeding-free gums.</p>
+                    </div>
+                    <span class="text-xs font-bold text-tealbrand-600 dark:text-tealbrand-500 inline-flex items-center gap-1">
+                        Select Treatment <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                    </span>
+                </button>
+
+                <!-- Card 3 -->
+                <button type="button" data-treatment="Painless Laser Root Canal (₹5,500)" class="treatment-card text-left p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-tealbrand-600 dark:hover:border-tealbrand-500 transition-colors flex flex-col justify-between space-y-5">
+                    <div class="space-y-2.5">
+                        <div class="flex items-center justify-between">
+                            <div class="w-10 h-10 rounded-xl bg-tealbrand-50 dark:bg-tealbrand-950 text-tealbrand-600 dark:text-tealbrand-500 flex items-center justify-center">
+                                <i data-lucide="shield-check" class="w-5 h-5"></i>
+                            </div>
+                            <span class="font-extrabold text-lg text-tealbrand-600 dark:text-tealbrand-500">₹5,500</span>
+                        </div>
+                        <h3 class="font-bold text-lg text-slate-900 dark:text-white">Painless Laser Root Canal</h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Single-sitting rotary endodontic therapy with cold-laser disinfection to save infected teeth comfortably.</p>
+                    </div>
+                    <span class="text-xs font-bold text-tealbrand-600 dark:text-tealbrand-500 inline-flex items-center gap-1">
+                        Select Treatment <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                    </span>
+                </button>
+
+                <!-- Card 4 -->
+                <button type="button" data-treatment="Laser Teeth Whitening (₹6,000)" class="treatment-card text-left p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-tealbrand-600 dark:hover:border-tealbrand-500 transition-colors flex flex-col justify-between space-y-5">
+                    <div class="space-y-2.5">
+                        <div class="flex items-center justify-between">
+                            <div class="w-10 h-10 rounded-xl bg-tealbrand-50 dark:bg-tealbrand-950 text-tealbrand-600 dark:text-tealbrand-500 flex items-center justify-center">
+                                <i data-lucide="sun" class="w-5 h-5"></i>
+                            </div>
+                            <span class="font-extrabold text-lg text-tealbrand-600 dark:text-tealbrand-500">₹6,000</span>
+                        </div>
+                        <h3 class="font-bold text-lg text-slate-900 dark:text-white">Laser Teeth Whitening</h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">45-minute sensitivity-free cold-laser enamel brightening that lifts deep tea and coffee stains.</p>
+                    </div>
+                    <span class="text-xs font-bold text-tealbrand-600 dark:text-tealbrand-500 inline-flex items-center gap-1">
+                        Select Treatment <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                    </span>
+                </button>
+
+                <!-- Card 5 -->
+                <button type="button" data-treatment="Invisible Clear Aligners (₹22,000)" class="treatment-card text-left p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-tealbrand-600 dark:hover:border-tealbrand-500 transition-colors flex flex-col justify-between space-y-5">
+                    <div class="space-y-2.5">
+                        <div class="flex items-center justify-between">
+                            <div class="w-10 h-10 rounded-xl bg-tealbrand-50 dark:bg-tealbrand-950 text-tealbrand-600 dark:text-tealbrand-500 flex items-center justify-center">
+                                <i data-lucide="smile" class="w-5 h-5"></i>
+                            </div>
+                            <span class="font-extrabold text-lg text-tealbrand-600 dark:text-tealbrand-500">₹22,000</span>
+                        </div>
+                        <h3 class="font-bold text-lg text-slate-900 dark:text-white">Invisible Clear Aligners</h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">3D digital scan and removable transparent aligner trays to straighten teeth without metal braces.</p>
+                    </div>
+                    <span class="text-xs font-bold text-tealbrand-600 dark:text-tealbrand-500 inline-flex items-center gap-1">
+                        Select Treatment <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                    </span>
+                </button>
+
+                <!-- Card 6 -->
+                <button type="button" data-treatment="Swiss Titanium Dental Implants (₹28,000)" class="treatment-card text-left p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-tealbrand-600 dark:hover:border-tealbrand-500 transition-colors flex flex-col justify-between space-y-5">
+                    <div class="space-y-2.5">
+                        <div class="flex items-center justify-between">
+                            <div class="w-10 h-10 rounded-xl bg-tealbrand-50 dark:bg-tealbrand-950 text-tealbrand-600 dark:text-tealbrand-500 flex items-center justify-center">
+                                <i data-lucide="award" class="w-5 h-5"></i>
+                            </div>
+                            <span class="font-extrabold text-lg text-tealbrand-600 dark:text-tealbrand-500">₹28,000</span>
+                        </div>
+                        <h3 class="font-bold text-lg text-slate-900 dark:text-white">Swiss Titanium Dental Implants</h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">3D keyhole-guided permanent tooth replacement paired with natural zirconia crowns.</p>
+                    </div>
+                    <span class="text-xs font-bold text-tealbrand-600 dark:text-tealbrand-500 inline-flex items-center gap-1">
+                        Select Treatment <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                    </span>
+                </button>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. MEET OUR DOCTORS SECTION ==================== -->
+    <section id="doctors" class="py-14 sm:py-20 bg-white dark:bg-slate-950 border-y border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-2xl mb-10">
+                <span class="text-xs font-extrabold uppercase tracking-widest text-tealbrand-600 dark:text-tealbrand-500">MDS Clinical Team</span>
+                <h2 class="font-extrabold text-2xl sm:text-4xl text-slate-900 dark:text-white mt-1">Meet Our Doctors</h2>
+                <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">Experienced specialists dedicated to gentle, ethical, and evidence-based dental care.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                
+                <!-- Doctor 1 -->
+                <div class="rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 overflow-hidden flex flex-col justify-between">
+                    <div>
+                        <div class="h-64 bg-slate-200 dark:bg-slate-800 overflow-hidden">
+                            <img 
+                                src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=700&q=85" 
+                                onerror="this.onerror=null;this.src='https://placehold.co/600x500/0d9488/ffffff?text=Dr.+Arjun+Menon';" 
+                                alt="Dr. Arjun Menon" 
+                                class="w-full h-full object-cover object-top"
+                            />
+                        </div>
+                        <div class="p-6 space-y-2">
+                            <div class="flex items-center justify-between gap-2">
+                                <h3 class="font-bold text-lg text-slate-900 dark:text-white">Dr. Arjun Menon</h3>
+                                <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-tealbrand-50 dark:bg-tealbrand-950 text-tealbrand-700 dark:text-tealbrand-500">14+ Yrs Exp</span>
+                            </div>
+                            <p class="text-xs font-bold text-tealbrand-600 dark:text-tealbrand-500">MDS — Prosthodontics & Implants</p>
+                            <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed pt-1">
+                                Chief Implantologist specializing in 3D-guided Swiss implants, zirconia crowns, and full-mouth smile rehabilitation.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <button type="button" data-doctor="Dr. Arjun Menon (Prosthodontics & Implants)" class="book-doctor-btn w-full py-3 px-4 rounded-xl bg-slate-900 hover:bg-tealbrand-600 dark:bg-slate-800 dark:hover:bg-tealbrand-600 text-white text-xs sm:text-sm font-bold transition-colors flex items-center justify-center gap-2">
+                            <i data-lucide="calendar-plus" class="w-4 h-4"></i>
+                            <span>Book with Doctor</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Doctor 2 -->
+                <div class="rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 overflow-hidden flex flex-col justify-between">
+                    <div>
+                        <div class="h-64 bg-slate-200 dark:bg-slate-800 overflow-hidden">
+                            <img 
+                                src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=700&q=85" 
+                                onerror="this.onerror=null;this.src='https://placehold.co/600x500/0d9488/ffffff?text=Dr.+Fathima+Nazrin';" 
+                                alt="Dr. Fathima Nazrin" 
+                                class="w-full h-full object-cover object-top"
+                            />
+                        </div>
+                        <div class="p-6 space-y-2">
+                            <div class="flex items-center justify-between gap-2">
+                                <h3 class="font-bold text-lg text-slate-900 dark:text-white">Dr. Fathima Nazrin</h3>
+                                <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-tealbrand-50 dark:bg-tealbrand-950 text-tealbrand-700 dark:text-tealbrand-500">10+ Yrs Exp</span>
+                            </div>
+                            <p class="text-xs font-bold text-tealbrand-600 dark:text-tealbrand-500">MDS — Orthodontics & Aligners</p>
+                            <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed pt-1">
+                                Certified Clear Aligner specialist focusing on 3D digital smile alignment, ceramic braces, and teen orthodontics.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <button type="button" data-doctor="Dr. Fathima Nazrin (Orthodontics & Aligners)" class="book-doctor-btn w-full py-3 px-4 rounded-xl bg-slate-900 hover:bg-tealbrand-600 dark:bg-slate-800 dark:hover:bg-tealbrand-600 text-white text-xs sm:text-sm font-bold transition-colors flex items-center justify-center gap-2">
+                            <i data-lucide="calendar-plus" class="w-4 h-4"></i>
+                            <span>Book with Doctor</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Doctor 3 -->
+                <div class="rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 overflow-hidden flex flex-col justify-between">
+                    <div>
+                        <div class="h-64 bg-slate-200 dark:bg-slate-800 overflow-hidden">
+                            <img 
+                                src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=700&q=85" 
+                                onerror="this.onerror=null;this.src='https://placehold.co/600x500/0d9488/ffffff?text=Dr.+Rahul+Krishnan';" 
+                                alt="Dr. Rahul Krishnan" 
+                                class="w-full h-full object-cover object-top"
+                            />
+                        </div>
+                        <div class="p-6 space-y-2">
+                            <div class="flex items-center justify-between gap-2">
+                                <h3 class="font-bold text-lg text-slate-900 dark:text-white">Dr. Rahul Krishnan</h3>
+                                <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-tealbrand-50 dark:bg-tealbrand-950 text-tealbrand-700 dark:text-tealbrand-500">11+ Yrs Exp</span>
+                            </div>
+                            <p class="text-xs font-bold text-tealbrand-600 dark:text-tealbrand-500">MDS — Endodontics & Cosmetic Dentistry</p>
+                            <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed pt-1">
+                                Specialist in single-sitting painless laser root canals, Zoom! teeth whitening, and natural porcelain veneers.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <button type="button" data-doctor="Dr. Rahul Krishnan (Endodontics & Cosmetic Dentistry)" class="book-doctor-btn w-full py-3 px-4 rounded-xl bg-slate-900 hover:bg-tealbrand-600 dark:bg-slate-800 dark:hover:bg-tealbrand-600 text-white text-xs sm:text-sm font-bold transition-colors flex items-center justify-center gap-2">
+                            <i data-lucide="calendar-plus" class="w-4 h-4"></i>
+                            <span>Book with Doctor</span>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. INTERACTIVE BEFORE & AFTER SMILE GALLERY ==================== -->
+    <section id="gallery" class="py-14 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+                <div>
+                    <span class="text-xs font-extrabold uppercase tracking-widest text-tealbrand-600 dark:text-tealbrand-500">Real Results</span>
+                    <h2 class="font-extrabold text-2xl sm:text-4xl text-slate-900 dark:text-white mt-1">Before & After Smile Gallery</h2>
+                </div>
+
+                <!-- Case Switcher -->
+                <div class="flex flex-wrap gap-2" id="gallery-tabs">
+                    <button type="button" data-case="whitening" class="gallery-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-tealbrand-600 text-white transition-colors">Laser Whitening</button>
+                    <button type="button" data-case="aligners" class="gallery-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:border-tealbrand-600 transition-colors">Clear Aligners</button>
+                    <button type="button" data-case="implants" class="gallery-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:border-tealbrand-600 transition-colors">Smile Veneers</button>
+                </div>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-8 items-center rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-4 sm:p-8">
+                <!-- Draggable Comparison Slider -->
+                <div class="lg:col-span-7">
+                    <div id="ba-container" class="relative w-full h-[260px] sm:h-[380px] rounded-2xl overflow-hidden select-none cursor-ew-resize border border-slate-200 dark:border-slate-700 touch-none">
+                        <img id="ba-after-img" src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=900&q=85" onerror="this.onerror=null;this.src='https://placehold.co/900x600/0d9488/ffffff?text=AFTER+Smile';" alt="After Dental Treatment" class="absolute inset-0 w-full h-full object-cover" />
+                        <span class="absolute top-3 right-3 px-2.5 py-1 rounded-lg bg-tealbrand-600 text-white text-xs font-bold">AFTER</span>
+
+                        <div id="ba-before-wrapper" style="width: 50%;" class="absolute inset-0 overflow-hidden">
+                            <img id="ba-before-img" src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=900&q=85" onerror="this.onerror=null;this.src='https://placehold.co/900x600/64748b/ffffff?text=BEFORE+Smile';" alt="Before Dental Treatment" style="filter: sepia(0.45) brightness(0.88);" class="w-full h-full object-cover" />
+                            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-slate-900/85 text-white text-xs font-bold">BEFORE</span>
+                        </div>
+
+                        <div id="ba-handle" style="left: 50%;" class="absolute top-0 bottom-0 w-0.5 bg-white -translate-x-1/2 pointer-events-none">
+                            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white text-tealbrand-600 border-2 border-tealbrand-600 flex items-center justify-center shadow">
+                                <i data-lucide="move-horizontal" class="w-4 h-4"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-center text-xs text-slate-500 dark:text-slate-400 mt-3">Drag the handle left or right to compare before and after</p>
+                </div>
+
+                <!-- Case Details -->
+                <div class="lg:col-span-5 space-y-4">
+                    <span id="case-badge" class="inline-block px-3 py-1 rounded-lg bg-tealbrand-50 dark:bg-tealbrand-950 text-tealbrand-700 dark:text-tealbrand-500 text-xs font-bold">
+                        Single 45-Min Session
+                    </span>
+                    <h3 id="case-title" class="font-extrabold text-2xl text-slate-900 dark:text-white">Zoom! Laser Teeth Whitening</h3>
+                    <p id="case-desc" class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                        Removed stubborn tea and coffee staining in a single 45-minute cold-laser session, brightening enamel by 6 shades with zero sensitivity.
+                    </p>
+                    <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 text-sm space-y-1.5">
+                        <div class="flex justify-between">
+                            <span class="text-slate-500 dark:text-slate-400">Treatment:</span>
+                            <span id="case-treatment" class="font-bold text-slate-900 dark:text-white">Laser Teeth Whitening</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-500 dark:text-slate-400">Starting Fee:</span>
+                            <span id="case-price" class="font-extrabold text-tealbrand-600 dark:text-tealbrand-500">₹6,000</span>
+                        </div>
+                    </div>
+                    <button id="case-book-btn" type="button" class="w-full py-3 px-5 rounded-xl bg-tealbrand-600 hover:bg-tealbrand-700 text-white font-bold text-sm transition-colors">
+                        Book Similar Consultation
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. 6 VERIFIED LOCAL PATIENT REVIEWS ==================== -->
+    <section id="reviews" class="py-14 sm:py-20 bg-white dark:bg-slate-950 border-y border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-2xl mb-10">
+                <span class="text-xs font-extrabold uppercase tracking-widest text-tealbrand-600 dark:text-tealbrand-500">Patient Stories</span>
+                <h2 class="font-extrabold text-2xl sm:text-4xl text-slate-900 dark:text-white mt-1">Verified Reviews from Thalassery</h2>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                
+                <!-- Review 1 -->
+                <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex flex-col justify-between space-y-4">
+                    <div class="space-y-2.5">
+                        <div class="flex items-center gap-0.5 text-amber-400">
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i><i data-lucide="star" class="w-4 h-4 fill-amber-400"></i><i data-lucide="star" class="w-4 h-4 fill-amber-400"></i><i data-lucide="star" class="w-4 h-4 fill-amber-400"></i><i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                        </div>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">"Dr. Rahul completed my laser root canal in one sitting with zero pain. Very hygienic and calm clinic near Old Bus Stand."</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-3 border-t border-slate-200/80 dark:border-slate-800">
+                        <div>
+                            <p class="font-bold text-sm text-slate-900 dark:text-white">Ananya Nambiar</p>
+                            <p class="text-xs text-slate-500 dark:text-slate-400">Dharmadam, Thalassery</p>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-bold text-tealbrand-600 dark:text-tealbrand-500">Laser RCT</span>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex flex-col justify-between space-y-4">
+                    <div class="space-y-2.5">
+                        <div class="flex items-center gap-0.5 text-amber-400">
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i><i data-lucide="star" class="w-4 h-4 fill-amber-400"></i><i data-lucide="star" class="w-4 h-4 fill-amber-400"></i><i data-lucide="star" class="w-4 h-4 fill-amber-400"></i><i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                        </div>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">"Got clear aligners from Dr. Fathima. The 3D scan showed my exact final smile before starting, and the trays are super comfortable."</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-3 border-t border-slate-200/80 dark:border-slate-800">
+                        <div>
+                            <p class="font-bold text-sm text-slate-900 dark:text-white">Muhammed Faizal</p>
+                            <p class="text-xs text-slate-500 dark:text-slate-400">New Mahe, Thalassery</p>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-bold text-tealbrand-600 dark:text-tealbrand-500">Aligners</span>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex flex-col justify-between space-y-4">
+                    <div class="space-y-2.5">
+                        <div class="flex items-center gap-0.5 text-amber-400">
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i><i data-lucide="star" class="w-4 h-4 fill-amber-400"></i><i data-lucide="star" class="w-4 h-4 fill-amber-400"></i><i data-lucide="star" class="w-4 h-4 fill-amber-400"></i><i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                        </div>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">"Came from Dubai for Swiss dental implants with Dr. Arjun Menon. Honest pricing, zero waiting time, and smooth WhatsApp updates."</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-3 border-t border-slate-200/80 dark:border-slate-800">
+                        <div>
+                            <p class="font-bold text-sm text-slate-900 dark:text-white">Rajesh Kurup</p>
+                            <p class="text-xs text-slate-500 dark:text-slate-400">Kadirur, Thalassery</p>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-bold text-tealbrand-600 dark:text-tealbrand-500">Implants</span>
+                    </div>
+                </div>
+
+                <!-- Review 4 -->
+                <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex flex-col justify-between space-y-4">
+                    <div class="space-y-2.5">
+                        <div class="flex items-center gap-0.5 text-amber-400">
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i><i data-lucide="star" class="w-4 h-4 fill-amber-400"></i><i data-lucide="star" class="w-4 h-4 fill-amber-400"></i><i data-lucide="star" class="w-4 h-4 fill-amber-400"></i><i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                        </div>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">"Booked laser whitening before my wedding. Took just 45 minutes with no tooth sensitivity at all. Highly recommended!"</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-3 border-t border-slate-200/80 dark:border-slate-800">
+                        <div>
+                            <p class="font-bold text-sm text-slate-900 dark:text-white">Aysha Mariyam</p>
+                            <p class="text-xs text-slate-500 dark:text-slate-400">Eranholi, Thalassery</p>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-bold text-tealbrand-600 dark:text-tealbrand-500">Whitening</span>
+                    </div>
+                </div>
+
+                <!-- Review 5 -->
+                <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex flex-col justify-between space-y-4">
+                    <div class="space-y-2.5">
+                        <div class="flex items-center gap-0.5 text-amber-400">
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i><i data-lucide="star" class="w-4 h-4 fill-amber-400"></i><i data-lucide="star" class="w-4 h-4 fill-amber-400"></i><i data-lucide="star" class="w-4 h-4 fill-amber-400"></i><i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                        </div>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">"Very gentle ultrasonic scaling and polishing. The doctors explain every detail clearly without pushing unnecessary procedures."</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-3 border-t border-slate-200/80 dark:border-slate-800">
+                        <div>
+                            <p class="font-bold text-sm text-slate-900 dark:text-white">Sneha Panicker</p>
+                            <p class="text-xs text-slate-500 dark:text-slate-400">Chokli, Thalassery</p>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-bold text-tealbrand-600 dark:text-tealbrand-500">Scaling</span>
+                    </div>
+                </div>
+
+                <!-- Review 6 -->
+                <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex flex-col justify-between space-y-4">
+                    <div class="space-y-2.5">
+                        <div class="flex items-center gap-0.5 text-amber-400">
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i><i data-lucide="star" class="w-4 h-4 fill-amber-400"></i><i data-lucide="star" class="w-4 h-4 fill-amber-400"></i><i data-lucide="star" class="w-4 h-4 fill-amber-400"></i><i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                        </div>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">"Brought my 7-year-old for a dental checkup. Friendly staff, easy parking on MG Road, and spotless equipment."</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-3 border-t border-slate-200/80 dark:border-slate-800">
+                        <div>
+                            <p class="font-bold text-sm text-slate-900 dark:text-white">Vivek Prabhakaran</p>
+                            <p class="text-xs text-slate-500 dark:text-slate-400">Pinarayi, Kannur</p>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-bold text-tealbrand-600 dark:text-tealbrand-500">Checkup</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 7. ACCORDION FAQs SECTION ==================== -->
+    <section id="faqs" class="py-14 sm:py-20">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-10">
+                <span class="text-xs font-extrabold uppercase tracking-widest text-tealbrand-600 dark:text-tealbrand-500">Common Questions</span>
+                <h2 class="font-extrabold text-2xl sm:text-4xl text-slate-900 dark:text-white mt-1">Frequently Asked Questions</h2>
+            </div>
+
+            <div class="space-y-3" id="faq-accordion">
+                <div class="faq-item rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 overflow-hidden">
+                    <button type="button" class="faq-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-bold text-sm sm:text-base text-slate-900 dark:text-white">
+                        <span>Are laser root canals and implants really pain-free?</span>
+                        <i data-lucide="chevron-down" class="w-5 h-5 text-tealbrand-600 transition-transform duration-200 shrink-0"></i>
+                    </button>
+                    <div class="faq-panel hidden px-5 pb-4 pt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed border-t border-slate-100 dark:border-slate-800">
+                        Yes. We use computer-assisted local anesthesia, cold dental lasers, and 3D keyhole surgical guides so procedures are gentle, quick, and virtually painless.
+                    </div>
+                </div>
+
+                <div class="faq-item rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 overflow-hidden">
+                    <button type="button" class="faq-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-bold text-sm sm:text-base text-slate-900 dark:text-white">
+                        <span>Where is Smile Dental located in Thalassery?</span>
+                        <i data-lucide="chevron-down" class="w-5 h-5 text-tealbrand-600 transition-transform duration-200 shrink-0"></i>
+                    </button>
+                    <div class="faq-panel hidden px-5 pb-4 pt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed border-t border-slate-100 dark:border-slate-800">
+                        We are located on the 2nd Floor, Crystal Arcade, Near Old Bus Stand, MG Road, Thalassery, Kerala 670101, with dedicated patient parking available.
+                    </div>
+                </div>
+
+                <div class="faq-item rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 overflow-hidden">
+                    <button type="button" class="faq-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-bold text-sm sm:text-base text-slate-900 dark:text-white">
+                        <span>How does WhatsApp appointment booking work?</span>
+                        <i data-lucide="chevron-down" class="w-5 h-5 text-tealbrand-600 transition-transform duration-200 shrink-0"></i>
+                    </button>
+                    <div class="faq-panel hidden px-5 pb-4 pt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed border-t border-slate-100 dark:border-slate-800">
+                        Fill in your name, phone, preferred treatment, doctor, date, and time slot below. Your booking reference is saved immediately and opens a pre-filled WhatsApp confirmation to our reception desk (+91 97474 15000).
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 8. SPLIT BOOKING & THALASSERY LOCATION SECTION ==================== -->
+    <section id="book" class="py-14 sm:py-20 bg-white dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+                
+                <!-- Left: Appointment Booking Form -->
+                <div class="lg:col-span-7">
+                    <form id="booking-form" novalidate class="p-6 sm:p-8 rounded-3xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-5">
+                        <div>
+                            <span class="text-xs font-extrabold uppercase tracking-widest text-tealbrand-600 dark:text-tealbrand-500">Online Reservation</span>
+                            <h2 class="font-extrabold text-2xl sm:text-3xl text-slate-900 dark:text-white mt-1">Book Your Appointment</h2>
+                            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-1">Instant booking with direct WhatsApp confirmation to +91 97474 15000.</p>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="patient-name" class="block text-xs font-bold uppercase tracking-wider text-slate-700 dark:text-slate-300 mb-1.5">Full Name *</label>
+                                <input type="text" id="patient-name" required placeholder="e.g., Arjun Nair" class="w-full px-4 py-3 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-tealbrand-600" />
+                                <p id="err-name" class="hidden text-xs text-rose-500 mt-1 font-semibold">Please enter your full name.</p>
+                            </div>
+
+                            <div>
+                                <label for="patient-phone" class="block text-xs font-bold uppercase tracking-wider text-slate-700 dark:text-slate-300 mb-1.5">Phone / WhatsApp *</label>
+                                <input type="tel" id="patient-phone" required placeholder="e.g., 9876543210" class="w-full px-4 py-3 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-tealbrand-600" />
+                                <p id="err-phone" class="hidden text-xs text-rose-500 mt-1 font-semibold">Please enter a valid 10-digit phone number.</p>
+                            </div>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="booking-treatment" class="block text-xs font-bold uppercase tracking-wider text-slate-700 dark:text-slate-300 mb-1.5">Treatment *</label>
+                                <select id="booking-treatment" required class="w-full px-4 py-3 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-tealbrand-600">
+                                    <option value="Dental Checkup & Digital X-Ray (₹800)">Dental Checkup & Digital X-Ray (₹800)</option>
+                                    <option value="Ultrasonic Scaling & Polishing (₹1,500)">Ultrasonic Scaling & Polishing (₹1,500)</option>
+                                    <option value="Painless Laser Root Canal (₹5,500)">Painless Laser Root Canal (₹5,500)</option>
+                                    <option value="Laser Teeth Whitening (₹6,000)">Laser Teeth Whitening (₹6,000)</option>
+                                    <option value="Invisible Clear Aligners (₹22,000)">Invisible Clear Aligners (₹22,000)</option>
+                                    <option value="Swiss Titanium Dental Implants (₹28,000)">Swiss Titanium Dental Implants (₹28,000)</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="booking-doctor" class="block text-xs font-bold uppercase tracking-wider text-slate-700 dark:text-slate-300 mb-1.5">Preferred Doctor *</label>
+                                <select id="booking-doctor" required class="w-full px-4 py-3 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-tealbrand-600">
+                                    <option value="Any Available Specialist">Any Available Specialist</option>
+                                    <option value="Dr. Arjun Menon (Prosthodontics & Implants)">Dr. Arjun Menon (Prosthodontics & Implants)</option>
+                                    <option value="Dr. Fathima Nazrin (Orthodontics & Aligners)">Dr. Fathima Nazrin (Orthodontics & Aligners)</option>
+                                    <option value="Dr. Rahul Krishnan (Endodontics & Cosmetic Dentistry)">Dr. Rahul Krishnan (Endodontics & Cosmetic Dentistry)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="booking-date" class="block text-xs font-bold uppercase tracking-wider text-slate-700 dark:text-slate-300 mb-1.5">Preferred Date *</label>
+                                <input type="date" id="booking-date" required class="w-full px-4 py-3 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-tealbrand-600" />
+                                <p id="err-date" class="hidden text-xs text-rose-500 mt-1 font-semibold">Please select a date.</p>
+                            </div>
+
+                            <div>
+                                <label for="booking-slot" class="block text-xs font-bold uppercase tracking-wider text-slate-700 dark:text-slate-300 mb-1.5">Time Slot *</label>
+                                <select id="booking-slot" required class="w-full px-4 py-3 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-tealbrand-600">
+                                    <option value="Morning (10:00 AM – 01:00 PM)">Morning (10:00 AM – 01:00 PM)</option>
+                                    <option value="Afternoon (02:00 PM – 05:00 PM)">Afternoon (02:00 PM – 05:00 PM)</option>
+                                    <option value="Evening (05:00 PM – 08:00 PM)">Evening (05:00 PM – 08:00 PM)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="w-full py-3.5 px-6 rounded-xl bg-tealbrand-600 hover:bg-tealbrand-700 text-white font-bold text-sm sm:text-base flex items-center justify-center gap-2 transition-colors">
+                            <i data-lucide="message-circle" class="w-5 h-5"></i>
+                            <span>Confirm & Send via WhatsApp</span>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Right: Thalassery Clinic Address & Google Maps Directions Card -->
+                <div class="lg:col-span-5">
+                    <div class="rounded-3xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 overflow-hidden">
+                        <div class="w-full h-56 bg-slate-200 dark:bg-slate-800">
+                            <iframe 
+                                title="Smile Dental Thalassery Google Map"
+                                src="https://maps.google.com/maps?q=Thalassery,Kerala,India&t=&z=14&ie=UTF8&iwloc=&output=embed" 
+                                class="w-full h-full border-0" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+
+                        <div class="p-6 space-y-4">
+                            <div>
+                                <span class="text-xs font-extrabold uppercase tracking-widest text-tealbrand-600 dark:text-tealbrand-500">Clinic Location</span>
+                                <h3 class="font-extrabold text-xl text-slate-900 dark:text-white mt-0.5">Smile Dental — Thalassery</h3>
+                            </div>
+
+                            <div class="space-y-3 text-sm">
+                                <div class="flex items-start gap-3">
+                                    <i data-lucide="map-pin" class="w-4 h-4 text-tealbrand-600 dark:text-tealbrand-500 mt-1 shrink-0"></i>
+                                    <p class="text-slate-600 dark:text-slate-300">2nd Floor, Crystal Arcade, Near Old Bus Stand, MG Road, Thalassery, Kerala 670101</p>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <i data-lucide="clock" class="w-4 h-4 text-tealbrand-600 dark:text-tealbrand-500 mt-1 shrink-0"></i>
+                                    <p class="text-slate-600 dark:text-slate-300">Mon – Sat: 9:30 AM – 8:00 PM • Sun: 10:00 AM – 2:00 PM</p>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <i data-lucide="phone" class="w-4 h-4 text-tealbrand-600 dark:text-tealbrand-500 mt-1 shrink-0"></i>
+                                    <p class="text-slate-600 dark:text-slate-300">
+                                        <a href="tel:+919747415000" class="font-bold text-slate-900 dark:text-white hover:underline">+91 97474 15000</a>
+                                        <span class="mx-1.5">•</span>
+                                        <a href="https://wa.me/919747415000" target="_blank" rel="noopener noreferrer" class="font-bold text-emerald-600 dark:text-emerald-400 hover:underline">WhatsApp Chat</a>
+                                    </p>
+                                </div>
+                            </div>
+
+                            <a href="https://www.google.com/maps/dir/?api=1&destination=Thalassery,Kerala,India" target="_blank" rel="noopener noreferrer" class="w-full py-3 px-4 rounded-xl bg-slate-900 hover:bg-tealbrand-600 dark:bg-slate-800 dark:hover:bg-tealbrand-600 text-white text-xs sm:text-sm font-bold flex items-center justify-center gap-2 transition-colors">
+                                <i data-lucide="navigation" class="w-4 h-4"></i>
+                                <span>Get Directions (Thalassery)</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="py-8 bg-slate-50 dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800 text-xs text-slate-500 dark:text-slate-400">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p>© <span id="footer-year"></span> Smile Dental, MG Road, Thalassery, Kerala • +91 97474 15000</p>
+            <div class="flex items-center gap-4">
+                <a href="#treatments" class="hover:text-tealbrand-600">Treatments</a>
+                <a href="#doctors" class="hover:text-tealbrand-600">Doctors</a>
+                <a href="#gallery" class="hover:text-tealbrand-600">Gallery</a>
+                <a href="#book" class="hover:text-tealbrand-600">Book</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== BOOKING CONFIRMATION MODAL ==================== -->
+    <div id="booking-confirm-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/60 backdrop-blur-sm">
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl max-w-md w-full p-6 sm:p-7 text-center space-y-4">
+            <div class="w-14 h-14 rounded-2xl bg-emerald-50 dark:bg-emerald-950 text-emerald-600 dark:text-emerald-400 flex items-center justify-center mx-auto">
+                <i data-lucide="check-circle-2" class="w-8 h-8"></i>
+            </div>
+
+            <div>
+                <h3 class="font-extrabold text-xl text-slate-900 dark:text-white">Appointment Reserved</h3>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Reference ID: <span id="modal-ref-id" class="font-mono font-bold text-tealbrand-600 dark:text-tealbrand-500">#SD-105</span></p>
+            </div>
+
+            <div id="modal-summary" class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-left text-xs sm:text-sm space-y-1.5 text-slate-700 dark:text-slate-200"></div>
+
+            <div class="space-y-2 pt-1">
+                <a id="modal-wa-btn" href="#" target="_blank" rel="noopener noreferrer" class="w-full py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm flex items-center justify-center gap-2 transition-colors">
+                    <i data-lucide="message-circle" class="w-4 h-4"></i>
+                    <span>Send via WhatsApp</span>
+                </a>
+                <button id="close-confirm-modal" type="button" class="w-full py-2.5 px-4 rounded-xl border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 font-semibold text-sm hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+                    Close
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== STAFF ADMIN LOGIN MODAL ==================== -->
+    <div id="admin-login-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/60 backdrop-blur-sm">
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl max-w-sm w-full p-6 space-y-4">
+            <div class="flex items-center justify-between">
+                <div>
+                    <h3 class="font-extrabold text-lg text-slate-900 dark:text-white">Staff Admin Login</h3>
+                    <p class="text-xs text-slate-500 dark:text-slate-400">Smile Dental Thalassery</p>
+                </div>
+                <button id="close-login-modal" type="button" class="p-1.5 rounded-lg text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <form id="admin-login-form" class="space-y-3.5">
+                <div>
+                    <label for="admin-id" class="block text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-400 mb-1">Login ID</label>
+                    <input type="text" id="admin-id" placeholder="admin" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-tealbrand-600" />
+                </div>
+
+                <div>
+                    <label for="admin-pass" class="block text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-400 mb-1">Passcode</label>
+                    <input type="password" id="admin-pass" placeholder="••••••••" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-tealbrand-600" />
+                    <p id="login-error" class="hidden text-xs text-rose-500 mt-1 font-semibold">Invalid Login ID or Passcode.</p>
+                </div>
+
+                <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs flex items-center justify-between">
+                    <span class="text-slate-600 dark:text-slate-300">ID: <strong>admin</strong> • Pass: <strong>admin123</strong></span>
+                    <button type="button" id="autofill-btn" class="font-bold text-tealbrand-600 dark:text-tealbrand-500 hover:underline">Auto-fill</button>
+                </div>
+
+                <button type="submit" class="w-full py-3 rounded-xl bg-tealbrand-600 hover:bg-tealbrand-700 text-white font-bold text-sm transition-colors">
+                    Sign In to Dashboard
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ==================== 9. FULL-SCREEN STAFF ADMIN DASHBOARD MODAL ==================== -->
+    <div id="admin-dashboard-modal" class="fixed inset-0 z-50 hidden flex-col bg-slate-50 dark:bg-slate-950">
+        
+        <!-- Top Bar -->
+        <div class="px-4 sm:px-8 py-4 bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-xl bg-tealbrand-600 text-white flex items-center justify-center">
+                    <i data-lucide="layout-dashboard" class="w-5 h-5"></i>
+                </div>
+                <div>
+                    <h3 class="font-extrabold text-base sm:text-lg text-slate-900 dark:text-white">Smile Dental — Staff Admin Dashboard</h3>
+                    <p class="text-xs text-slate-500 dark:text-slate-400">Thalassery Appointment Management & WhatsApp Follow-Up</p>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-2">
+                <button id="export-csv-btn" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-bold transition-colors">
+                    <i data-lucide="download" class="w-4 h-4"></i>
+                    <span>Export CSV</span>
+                </button>
+                <button id="close-dashboard-btn" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 text-xs sm:text-sm font-bold transition-colors">
+                    <i data-lucide="x" class="w-4 h-4"></i>
+                    <span>Close</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Dashboard Content -->
+        <div class="flex-1 overflow-y-auto p-4 sm:p-8 max-w-7xl w-full mx-auto space-y-6">
+            
+            <!-- Stat Cards -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="p-4 sm:p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+                    <p class="text-xs font-bold uppercase tracking-wider text-slate-400">Total Bookings</p>
+                    <p id="stat-total" class="font-extrabold text-2xl sm:text-3xl text-slate-900 dark:text-white mt-1">0</p>
+                </div>
+                <div class="p-4 sm:p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+                    <p class="text-xs font-bold uppercase tracking-wider text-amber-600">Pending</p>
+                    <p id="stat-pending" class="font-extrabold text-2xl sm:text-3xl text-amber-600 mt-1">0</p>
+                </div>
+                <div class="p-4 sm:p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+                    <p class="text-xs font-bold uppercase tracking-wider text-tealbrand-600 dark:text-tealbrand-500">Confirmed</p>
+                    <p id="stat-confirmed" class="font-extrabold text-2xl sm:text-3xl text-tealbrand-600 dark:text-tealbrand-500 mt-1">0</p>
+                </div>
+                <div class="p-4 sm:p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+                    <p class="text-xs font-bold uppercase tracking-wider text-emerald-600">Completed</p>
+                    <p id="stat-completed" class="font-extrabold text-2xl sm:text-3xl text-emerald-600 mt-1">0</p>
+                </div>
+            </div>
+
+            <!-- Search & Filter Controls -->
+            <div class="flex flex-col sm:flex-row gap-3">
+                <div class="relative flex-1">
+                    <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+                    <input type="text" id="admin-search" placeholder="Search patient name, phone, ID, treatment, or doctor..." class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-tealbrand-600" />
+                </div>
+                <select id="admin-status-filter" class="px-4 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-sm font-semibold text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-tealbrand-600">
+                    <option value="ALL">All Statuses</option>
+                    <option value="Pending">Pending</option>
+                    <option value="Confirmed">Confirmed</option>
+                    <option value="Completed">Completed</option>
+                </select>
+            </div>
+
+            <!-- Appointments Table -->
+            <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 overflow-hidden">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse text-sm">
+                        <thead>
+                            <tr class="bg-slate-50 dark:bg-slate-800/80 border-b border-slate-200 dark:border-slate-800 text-[11px] font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+                                <th class="py-3.5 px-4">Patient & Ref</th>
+                                <th class="py-3.5 px-4">Treatment & Doctor</th>
+                                <th class="py-3.5 px-4">Date & Slot</th>
+                                <th class="py-3.5 px-4">Status</th>
+                                <th class="py-3.5 px-4 text-right">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="admin-tbody" class="divide-y divide-slate-100 dark:divide-slate-800"></tbody>
+                    </table>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ==================== LIGHTWEIGHT TOAST MESSAGE ==================== -->
+    <div id="toast" class="fixed bottom-4 right-4 z-50 hidden items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900 dark:bg-slate-800 text-white text-xs sm:text-sm font-semibold border border-slate-700">
+        <i data-lucide="check" class="w-4 h-4 text-tealbrand-500"></i>
+        <span id="toast-msg">Updated</span>
+    </div>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            if (window.lucide) {
+                lucide.createIcons();
+            }
+
+            document.getElementById('footer-year').textContent = new Date().getFullYear();
+
+            const CLINIC_WHATSAPP = '919747415000';
+            const STORAGE_KEY = 'smile_dental_thalassery_clean_v1';
+
+            function notify(text) {
+                const toast = document.getElementById('toast');
+                document.getElementById('toast-msg').textContent = text;
+                toast.classList.remove('hidden');
+                toast.classList.add('flex');
+                setTimeout(() => {
+                    toast.classList.add('hidden');
+                    toast.classList.remove('flex');
+                }, 2600);
+            }
+
+            // -------------------- 1. LIGHT / DARK THEME TOGGLE --------------------
+            document.getElementById('theme-toggle').addEventListener('click', () => {
+                const isDark = document.documentElement.classList.toggle('dark');
+                localStorage.setItem('smiledental_clean_theme', isDark ? 'dark' : 'light');
+            });
+
+            // -------------------- 2. ADMIN PILL & DEMO POPOVER --------------------
+            const adminPillBtn = document.getElementById('admin-pill-btn');
+            const adminPopover = document.getElementById('admin-popover');
+
+            function togglePopover(show) {
+                adminPillBtn.setAttribute('aria-expanded', String(show));
+                if (show) {
+                    adminPopover.classList.remove('hidden');
+                } else {
+                    adminPopover.classList.add('hidden');
+                }
+            }
+
+            adminPillBtn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                togglePopover(adminPopover.classList.contains('hidden'));
+            });
+
+            document.addEventListener('click', (e) => {
+                if (!adminPopover.classList.contains('hidden') && !adminPopover.contains(e.target) && !adminPillBtn.contains(e.target)) {
+                    togglePopover(false);
+                }
+            });
+
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') {
+                    togglePopover(false);
+                }
+            });
+
+            // -------------------- 3. TREATMENT CARDS & DOCTOR BOOKING PRE-FILL --------------------
+            const treatmentSelect = document.getElementById('booking-treatment');
+            const doctorSelect = document.getElementById('booking-doctor');
+
+            document.querySelectorAll('.treatment-card').forEach(card => {
+                card.addEventListener('click', () => {
+                    const val = card.getAttribute('data-treatment');
+                    if (val) {
+                        treatmentSelect.value = val;
+                        document.getElementById('book').scrollIntoView({ behavior: 'smooth' });
+                        notify(`Selected: ${val.split(' (')[0]}`);
+                    }
+                });
+            });
+
+            document.querySelectorAll('.book-doctor-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const doc = btn.getAttribute('data-doctor');
+                    if (doc) {
+                        doctorSelect.value = doc;
+                        document.getElementById('book').scrollIntoView({ behavior: 'smooth' });
+                        notify(`Selected ${doc.split(' (')[0]}`);
+                    }
+                });
+            });
+
+            // -------------------- 4. INTERACTIVE BEFORE & AFTER SMILE GALLERY --------------------
+            const galleryCases = {
+                whitening: {
+                    badge: 'Single 45-Min Session',
+                    title: 'Zoom! Laser Teeth Whitening',
+                    desc: 'Removed stubborn tea and coffee staining in a single 45-minute cold-laser session, brightening enamel by 6 shades with zero sensitivity.',
+                    treatment: 'Laser Teeth Whitening',
+                    optionValue: 'Laser Teeth Whitening (₹6,000)',
+                    price: '₹6,000',
+                    afterImg: 'https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=900&q=85',
+                    beforeImg: 'https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=900&q=85',
+                    beforeFilter: 'sepia(0.45) brightness(0.88)'
+                },
+                aligners: {
+                    badge: '6 Months • Clear Trays',
+                    title: '3D Invisible Clear Aligners',
+                    desc: 'Closed front spacing and gently aligned rotated teeth using custom transparent trays without metal brackets or wires.',
+                    treatment: 'Invisible Clear Aligners',
+                    optionValue: 'Invisible Clear Aligners (₹22,000)',
+                    price: '₹22,000',
+                    afterImg: 'https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=900&q=85',
+                    beforeImg: 'https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=900&q=85',
+                    beforeFilter: 'grayscale(0.35) brightness(0.86)'
+                },
+                implants: {
+                    badge: '2 Visits • Natural Finish',
+                    title: 'Porcelain Smile Restoration',
+                    desc: 'Restored chipped edges and tooth symmetry with custom-shaded ceramic restorations for a healthy, confident smile.',
+                    treatment: 'Swiss Titanium Dental Implants',
+                    optionValue: 'Swiss Titanium Dental Implants (₹28,000)',
+                    price: '₹28,000',
+                    afterImg: 'https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=900&q=85',
+                    beforeImg: 'https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=900&q=85',
+                    beforeFilter: 'sepia(0.4) brightness(0.85)'
+                }
+            };
+
+            let currentCase = 'whitening';
+            const baContainer = document.getElementById('ba-container');
+            const baBeforeWrapper = document.getElementById('ba-before-wrapper');
+            const baHandle = document.getElementById('ba-handle');
+            const baAfterImg = document.getElementById('ba-after-img');
+            const baBeforeImg = document.getElementById('ba-before-img');
+
+            function updateSlider(clientX) {
+                const rect = baContainer.getBoundingClientRect();
+                let pct = ((clientX - rect.left) / rect.width) * 100;
+                pct = Math.max(5, Math.min(95, pct));
+                baBeforeWrapper.style.width = `${pct}%`;
+                baHandle.style.left = `${pct}%`;
+            }
+
+            let isDragging = false;
+            baContainer.addEventListener('mousedown', (e) => { isDragging = true; updateSlider(e.clientX); });
+            window.addEventListener('mousemove', (e) => { if (isDragging) updateSlider(e.clientX); });
+            window.addEventListener('mouseup', () => { isDragging = false; });
+
+            baContainer.addEventListener('touchstart', (e) => {
+                isDragging = true;
+                if (e.touches[0]) updateSlider(e.touches[0].clientX);
+            }, { passive: true });
+            baContainer.addEventListener('touchmove', (e) => {
+                if (isDragging && e.touches[0]) updateSlider(e.touches[0].clientX);
+            }, { passive: true });
+            window.addEventListener('touchend', () => { isDragging = false; });
+
+            document.querySelectorAll('.gallery-tab-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    currentCase = btn.dataset.case;
+                    const data = galleryCases[currentCase];
+
+                    document.querySelectorAll('.gallery-tab-btn').forEach(b => {
+                        b.className = 'gallery-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:border-tealbrand-600 transition-colors';
+                    });
+                    btn.className = 'gallery-tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-tealbrand-600 text-white transition-colors';
+
+                    document.getElementById('case-badge').textContent = data.badge;
+                    document.getElementById('case-title').textContent = data.title;
+                    document.getElementById('case-desc').textContent = data.desc;
+                    document.getElementById('case-treatment').textContent = data.treatment;
+                    document.getElementById('case-price').textContent = data.price;
+
+                    baAfterImg.src = data.afterImg;
+                    baBeforeImg.src = data.beforeImg;
+                    baBeforeImg.style.filter = data.beforeFilter;
+                    baBeforeWrapper.style.width = '50%';
+                    baHandle.style.left = '50%';
+                });
+            });
+
+            document.getElementById('case-book-btn').addEventListener('click', () => {
+                treatmentSelect.value = galleryCases[currentCase].optionValue;
+                document.getElementById('book').scrollIntoView({ behavior: 'smooth' });
+            });
+
+            // -------------------- 5. ACCORDION FAQs --------------------
+            document.querySelectorAll('.faq-trigger').forEach(trigger => {
+                trigger.addEventListener('click', () => {
+                    const item = trigger.closest('.faq-item');
+                    const panel = item.querySelector('.faq-panel');
+                    const icon = trigger.querySelector('svg');
+                    const isClosed = panel.classList.contains('hidden');
+
+                    document.querySelectorAll('.faq-panel').forEach(p => p.classList.add('hidden'));
+                    document.querySelectorAll('.faq-trigger svg').forEach(svg => svg.classList.remove('rotate-180'));
+
+                    if (isClosed) {
+                        panel.classList.remove('hidden');
+                        if (icon) icon.classList.add('rotate-180');
+                    }
+                });
+            });
+
+            // -------------------- 6. BOOKING FORM & LOCALSTORAGE (4 SEED RECORDS) --------------------
+            const todayIso = new Date().toISOString().split('T')[0];
+            const dateInput = document.getElementById('booking-date');
+            dateInput.min = todayIso;
+            dateInput.value = todayIso;
+
+            function getDefaultBookings() {
+                return [
+                    {
+                        id: 'SD-101',
+                        name: 'Meera Krishnan',
+                        phone: '9847123450',
+                        treatment: 'Laser Teeth Whitening (₹6,000)',
+                        doctor: 'Dr. Rahul Krishnan (Endodontics & Cosmetic Dentistry)',
+                        date: todayIso,
+                        slot: 'Morning (10:00 AM – 01:00 PM)',
+                        status: 'Confirmed'
+                    },
+                    {
+                        id: 'SD-102',
+                        name: 'Rohan Varghese',
+                        phone: '9447098765',
+                        treatment: 'Invisible Clear Aligners (₹22,000)',
+                        doctor: 'Dr. Fathima Nazrin (Orthodontics & Aligners)',
+                        date: todayIso,
+                        slot: 'Afternoon (02:00 PM – 05:00 PM)',
+                        status: 'Pending'
+                    },
+                    {
+                        id: 'SD-103',
+                        name: 'Lakshmi Nair',
+                        phone: '9995112233',
+                        treatment: 'Swiss Titanium Dental Implants (₹28,000)',
+                        doctor: 'Dr. Arjun Menon (Prosthodontics & Implants)',
+                        date: todayIso,
+                        slot: 'Evening (05:00 PM – 08:00 PM)',
+                        status: 'Completed'
+                    },
+                    {
+                        id: 'SD-104',
+                        name: 'Aravind Menon',
+                        phone: '9746554433',
+                        treatment: 'Painless Laser Root Canal (₹5,500)',
+                        doctor: 'Dr. Rahul Krishnan (Endodontics & Cosmetic Dentistry)',
+                        date: todayIso,
+                        slot: 'Morning (10:00 AM – 01:00 PM)',
+                        status: 'Pending'
+                    }
+                ];
+            }
+
+            function getBookings() {
+                try {
+                    const raw = localStorage.getItem(STORAGE_KEY);
+                    if (!raw) {
+                        const seed = getDefaultBookings();
+                        localStorage.setItem(STORAGE_KEY, JSON.stringify(seed));
+                        return seed;
+                    }
+                    return JSON.parse(raw);
+                } catch (err) {
+                    return [];
+                }
+            }
+
+            function saveBookings(list) {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
+            }
+
+            const bookingForm = document.getElementById('booking-form');
+            bookingForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+
+                const name = document.getElementById('patient-name').value.trim();
+                const phone = document.getElementById('patient-phone').value.replace(/\D/g, '');
+                const date = dateInput.value;
+                const slot = document.getElementById('booking-slot').value;
+
+                let isValid = true;
+                if (name.length < 2) {
+                    document.getElementById('err-name').classList.remove('hidden');
+                    isValid = false;
+                } else {
+                    document.getElementById('err-name').classList.add('hidden');
+                }
+
+                if (phone.length < 10) {
+                    document.getElementById('err-phone').classList.remove('hidden');
+                    isValid = false;
+                } else {
+                    document.getElementById('err-phone').classList.add('hidden');
+                }
+
+                if (!date) {
+                    document.getElementById('err-date').classList.remove('hidden');
+                    isValid = false;
+                } else {
+                    document.getElementById('err-date').classList.add('hidden');
+                }
+
+                if (!isValid) return;
+
+                const list = getBookings();
+                const refId = 'SD-' + (105 + list.length);
+                const newBooking = {
+                    id: refId,
+                    name,
+                    phone,
+                    treatment: treatmentSelect.value,
+                    doctor: doctorSelect.value,
+                    date,
+                    slot,
+                    status: 'Pending'
+                };
+
+                list.unshift(newBooking);
+                saveBookings(list);
+
+                const waText = encodeURIComponent(
+                    `Hello Smile Dental Thalassery! Please confirm my appointment:\n` +
+                    `• Ref ID: #${refId}\n` +
+                    `• Patient: ${newBooking.name}\n` +
+                    `• Phone: ${newBooking.phone}\n` +
+                    `• Treatment: ${newBooking.treatment}\n` +
+                    `• Doctor: ${newBooking.doctor}\n` +
+                    `• Date: ${newBooking.date}\n` +
+                    `• Time Slot: ${newBooking.slot}`
+                );
+                const waUrl = `https://wa.me/${CLINIC_WHATSAPP}?text=${waText}`;
+
+                document.getElementById('modal-ref-id').textContent = `#${refId}`;
+                document.getElementById('modal-summary').innerHTML = `
+                    <p><strong>Patient:</strong> ${newBooking.name} (${newBooking.phone})</p>
+                    <p><strong>Treatment:</strong> ${newBooking.treatment}</p>
+                    <p><strong>Doctor:</strong> ${newBooking.doctor}</p>
+                    <p><strong>Date & Slot:</strong> ${newBooking.date} • ${newBooking.slot}</p>
+                `;
+                document.getElementById('modal-wa-btn').href = waUrl;
+
+                const confirmModal = document.getElementById('booking-confirm-modal');
+                confirmModal.classList.remove('hidden');
+                confirmModal.classList.add('flex');
+
+                window.open(waUrl, '_blank', 'noopener,noreferrer');
+
+                bookingForm.reset();
+                dateInput.value = todayIso;
+            });
+
+            document.getElementById('close-confirm-modal').addEventListener('click', () => {
+                const confirmModal = document.getElementById('booking-confirm-modal');
+                confirmModal.classList.add('hidden');
+                confirmModal.classList.remove('flex');
+            });
+
+            // -------------------- 7. STAFF ADMIN LOGIN & FULL-SCREEN DASHBOARD --------------------
+            const loginModal = document.getElementById('admin-login-modal');
+            const dashboardModal = document.getElementById('admin-dashboard-modal');
+
+            function openLoginModal() {
+                document.getElementById('login-error').classList.add('hidden');
+                document.getElementById('admin-id').value = '';
+                document.getElementById('admin-pass').value = '';
+                loginModal.classList.remove('hidden');
+                loginModal.classList.add('flex');
+                setTimeout(() => document.getElementById('admin-id').focus(), 40);
+            }
+
+            function openDashboard() {
+                dashboardModal.classList.remove('hidden');
+                dashboardModal.classList.add('flex');
+                renderAdminTable();
+            }
+
+            document.getElementById('open-login-modal-btn').addEventListener('click', () => {
+                togglePopover(false);
+                openLoginModal();
+            });
+
+            document.getElementById('one-click-demo-btn').addEventListener('click', () => {
+                togglePopover(false);
+                openDashboard();
+                notify('Logged in as Demo Admin');
+            });
+
+            document.getElementById('close-login-modal').addEventListener('click', () => {
+                loginModal.classList.add('hidden');
+                loginModal.classList.remove('flex');
+            });
+
+            document.getElementById('autofill-btn').addEventListener('click', () => {
+                document.getElementById('admin-id').value = 'admin';
+                document.getElementById('admin-pass').value = 'admin123';
+            });
+
+            document.getElementById('admin-login-form').addEventListener('submit', (e) => {
+                e.preventDefault();
+                const id = document.getElementById('admin-id').value.trim().toLowerCase();
+                const pass = document.getElementById('admin-pass').value.trim();
+
+                if (id === 'admin' && pass === 'admin123') {
+                    loginModal.classList.add('hidden');
+                    loginModal.classList.remove('flex');
+                    openDashboard();
+                } else {
+                    document.getElementById('login-error').classList.remove('hidden');
+                }
+            });
+
+            document.getElementById('close-dashboard-btn').addEventListener('click', () => {
+                dashboardModal.classList.add('hidden');
+                dashboardModal.classList.remove('flex');
+            });
+
+            const searchInput = document.getElementById('admin-search');
+            const statusFilter = document.getElementById('admin-status-filter');
+            searchInput.addEventListener('input', renderAdminTable);
+            statusFilter.addEventListener('change', renderAdminTable);
+
+            function renderAdminTable() {
+                const list = getBookings();
+                const q = searchInput.value.toLowerCase().trim();
+                const statusVal = statusFilter.value;
+
+                document.getElementById('stat-total').textContent = list.length;
+                document.getElementById('stat-pending').textContent = list.filter(i => i.status === 'Pending').length;
+                document.getElementById('stat-confirmed').textContent = list.filter(i => i.status === 'Confirmed').length;
+                document.getElementById('stat-completed').textContent = list.filter(i => i.status === 'Completed').length;
+
+                const filtered = list.filter(item => {
+                    const matchQ =
+                        item.name.toLowerCase().includes(q) ||
+                        item.phone.includes(q) ||
+                        item.id.toLowerCase().includes(q) ||
+                        item.treatment.toLowerCase().includes(q) ||
+                        item.doctor.toLowerCase().includes(q);
+                    const matchS = statusVal === 'ALL' || item.status === statusVal;
+                    return matchQ && matchS;
+                });
+
+                const tbody = document.getElementById('admin-tbody');
+                tbody.innerHTML = '';
+
+                if (filtered.length === 0) {
+                    tbody.innerHTML = `<tr><td colspan="5" class="py-8 text-center text-slate-500 dark:text-slate-400">No appointments match your filter.</td></tr>`;
+                    return;
+                }
+
+                filtered.forEach(item => {
+                    const badgeColors = {
+                        Pending: 'bg-amber-50 text-amber-700 dark:bg-amber-950 dark:text-amber-300',
+                        Confirmed: 'bg-tealbrand-50 text-tealbrand-700 dark:bg-tealbrand-950 dark:text-tealbrand-300',
+                        Completed: 'bg-emerald-50 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300'
+                    }[item.status] || 'bg-slate-100 text-slate-700';
+
+                    const phoneIntl = item.phone.length === 10 ? `91${item.phone}` : item.phone;
+                    const replyMsg = encodeURIComponent(
+                        `Hello ${item.name}, greetings from Smile Dental Thalassery! Your appointment (#${item.id}) for ${item.treatment} on ${item.date} (${item.slot}) is ${item.status.toUpperCase()}.`
+                    );
+
+                    const tr = document.createElement('tr');
+                    tr.className = 'hover:bg-slate-50/70 dark:hover:bg-slate-800/40';
+                    tr.innerHTML = `
+                        <td class="py-3.5 px-4">
+                            <p class="font-bold text-slate-900 dark:text-white">${item.name} <span class="font-mono text-xs text-slate-400 ml-1">#${item.id}</span></p>
+                            <p class="text-xs text-slate-500 dark:text-slate-400">${item.phone}</p>
+                        </td>
+                        <td class="py-3.5 px-4">
+                            <p class="font-semibold text-slate-800 dark:text-slate-200">${item.treatment}</p>
+                            <p class="text-xs text-tealbrand-600 dark:text-tealbrand-500">${item.doctor}</p>
+                        </td>
+                        <td class="py-3.5 px-4">
+                            <p class="font-bold text-slate-800 dark:text-slate-200">${item.date}</p>
+                            <p class="text-xs text-slate-500 dark:text-slate-400">${item.slot}</p>
+                        </td>
+                        <td class="py-3.5 px-4">
+                            <select data-id="${item.id}" class="status-dropdown px-2.5 py-1 rounded-lg text-xs font-bold border border-slate-200 dark:border-slate-700 cursor-pointer ${badgeColors}">
+                                <option value="Pending" ${item.status === 'Pending' ? 'selected' : ''}>Pending</option>
+                                <option value="Confirmed" ${item.status === 'Confirmed' ? 'selected' : ''}>Confirmed</option>
+                                <option value="Completed" ${item.status === 'Completed' ? 'selected' : ''}>Completed</option>
+                            </select>
+                        </td>
+                        <td class="py-3.5 px-4 text-right">
+                            <div class="inline-flex items-center gap-1.5">
+                                <a href="https://wa.me/${phoneIntl}?text=${replyMsg}" target="_blank" rel="noopener noreferrer" title="WhatsApp Patient" class="p-2 rounded-lg bg-emerald-50 hover:bg-emerald-100 dark:bg-emerald-950 text-emerald-600 dark:text-emerald-400 transition-colors">
+                                    <i data-lucide="message-circle" class="w-4 h-4"></i>
+                                </a>
+                                <button type="button" data-id="${item.id}" title="Delete" class="delete-btn p-2 rounded-lg bg-rose-50 hover:bg-rose-100 dark:bg-rose-950 text-rose-600 dark:text-rose-400 transition-colors">
+                                    <i data-lucide="trash-2" class="w-4 h-4"></i>
+                                </button>
+                            </div>
+                        </td>
+                    `;
+                    tbody.appendChild(tr);
+                });
+
+                if (window.lucide) {
+                    lucide.createIcons();
+                }
+
+                document.querySelectorAll('.status-dropdown').forEach(sel => {
+                    sel.addEventListener('change', (e) => {
+                        const targetId = e.target.dataset.id;
+                        const updated = getBookings().map(b => b.id === targetId ? { ...b, status: e.target.value } : b);
+                        saveBookings(updated);
+                        renderAdminTable();
+                        notify(`#${targetId} marked ${e.target.value}`);
+                    });
+                });
+
+                document.querySelectorAll('.delete-btn').forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        const targetId = btn.dataset.id;
+                        const updated = getBookings().filter(b => b.id !== targetId);
+                        saveBookings(updated);
+                        renderAdminTable();
+                        notify(`#${targetId} deleted`);
+                    });
+                });
+            }
+
+            // Export CSV
+            document.getElementById('export-csv-btn').addEventListener('click', () => {
+                const rows = getBookings();
+                if (!rows.length) {
+                    notify('No bookings to export');
+                    return;
+                }
+                const headers = ['Ref ID', 'Patient Name', 'Phone', 'Treatment', 'Doctor', 'Date', 'Time Slot', 'Status'];
+                const lines = rows.map(r => [
+                    r.id,
+                    `"${r.name.replace(/"/g, '""')}"`,
+                    r.phone,
+                    `"${r.treatment.replace(/"/g, '""')}"`,
+                    `"${r.doctor.replace(/"/g, '""')}"`,
+                    r.date,
+                    `"${r.slot}"`,
+                    r.status
+                ].join(','));
+
+                const csvContent = 'data:text/csv;charset=utf-8,' + [headers.join(','), ...lines].join('\n');
+                const link = document.createElement('a');
+                link.setAttribute('href', encodeURI(csvContent));
+                link.setAttribute('download', `smile_dental_thalassery_${todayIso}.csv`);
+                document.body.appendChild(link);
+                link.click();
+                document.body.removeChild(link);
+                notify('CSV exported');
+            });
+        });
+    </script>
+</body>
+</html>
+```
